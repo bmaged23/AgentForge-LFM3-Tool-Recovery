@@ -40,7 +40,10 @@ try:
     tarfile.open(fileobj=io.BytesIO(base64.b64decode(BUNDLE))).extractall(filter='data')
     Path("data/final-selection-arguments-v2").chmod(0o700)
     Path("data/final-selection-arguments-v2/private-selection.jsonl").chmod(0o600)
-    sys.path.insert(0, "/tmp/scripts")
+    audit_dir = Path("/tmp/scripts/evaluation")
+    if not audit_dir.is_dir():
+        audit_dir = Path("/tmp/scripts")
+    sys.path.insert(0, str(audit_dir))
     os.environ['PYTHONPATH'] = '/tmp/src'
     reports = {json.loads(p.read_text())['adapter']: p for p in Path('/kaggle/input').rglob('compare_report.json')}
     report = reports['3001d9db3925677126a6b1f765326c2d23dcafa87d0cba008620f467effdc096']
@@ -52,7 +55,7 @@ try:
         Path('results/m8-dpo/export.json').read_text())['files']['adapter_model.safetensors']
     total = 0
     for phase in ('recovery','arguments_v2'):
-        args = [sys.executable,'scripts/audit_m5_baseline.py',str(source/phase)]
+        args = [sys.executable,str(audit_dir / 'audit_m5_baseline.py'),str(source/phase)]
         if phase == 'arguments_v2':
             args.append('--arguments-v2')
         result = json.loads(call(args))
@@ -71,7 +74,7 @@ try:
     call(['git','clone','--quiet','--filter=blob:none','https://github.com/ShishirPatil/gorilla.git',repo])
     call(['git','-C',repo,'checkout','--quiet','--detach',frozen['bfcl_revision']])
     phase = 'bfcl'
-    raw = call([sys.executable,'scripts/audit_m5_bfcl.py',str(source/'bfcl')])
+    raw = call([sys.executable,str(audit_dir / 'audit_m5_bfcl.py'),str(source/'bfcl')])
     result = json.JSONDecoder().raw_decode(raw[raw.rindex('{\n  "status":'):])[0]
     assert result['correct'] == expected['bfcl']
     (out/'audit_bfcl.json').write_text(json.dumps(result,indent=2))

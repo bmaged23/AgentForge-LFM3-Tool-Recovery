@@ -62,7 +62,7 @@ def check():
     stage('unpack')
     code.mkdir()
     tarfile.open(fileobj=io.BytesIO(base64.b64decode(BUNDLE))).extractall(code,filter='data')
-    sys.path[:0] = [str(code/'scripts'),str(code/'src')]
+    sys.path[:0] = [str(code/'scripts/training'),str(code/'scripts/evaluation'),str(code/'scripts'),str(code/'src')]
     from m8_rollout import self_test, records, wf
     from m8_dev import cases
     from collections import Counter

@@ -1,5 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="411" viewBox="0 0 1000 411" role="img" aria-labelledby="title">
 <title id="title">Recovery by task. Strict passes out of 96 per row. Greener cells indicate more passes.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .bar {transform-box:fill-box;transform-origin:left center;animation:draw 8s ease-in-out infinite;animation-delay:var(--delay)}
+ .reverse {transform-origin:right center}
+ .cell {animation:focus 8s ease-in-out infinite;animation-delay:var(--delay)}
+}
+@keyframes draw {
+ 0% {transform:scaleX(.04);opacity:.45}
+ 14%,92% {transform:scaleX(1);opacity:1}
+ 100% {transform:scaleX(.04);opacity:.45}
+}
+@keyframes focus {
+ 0%,24%,100% {stroke:transparent;stroke-width:0}
+ 5%,19% {stroke:#8dffe1;stroke-width:2.5}
+}
+</style>
 <rect x="0" y="0" width="1000" height="411" rx="18" fill="#101d2c"/>
 <g font-family="DejaVu Sans, sans-serif">
 <text x="36" y="45" text-anchor="start" font-size="26" fill="#f4f8fc" font-weight="700">Recovery by task</text>
@@ -9,48 +25,48 @@
 <text x="686" y="123" text-anchor="middle" font-size="19" fill="#b2c5da" font-weight="700">+ DPO</text>
 <text x="864" y="123" text-anchor="middle" font-size="19" fill="#b2c5da" font-weight="700">+ GRPO</text>
 <text x="36" y="166" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Stateful</text>
-<rect x="247" y="138" width="166" height="42" rx="5" fill="#283849"/>
+<rect class="cell" style="--delay:0.00s" x="247" y="138" width="166" height="42" rx="5" fill="#283849"/>
 <text x="330" y="166" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">10</text>
-<rect x="425" y="138" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:2.00s" x="425" y="138" width="166" height="42" rx="5" fill="#106955"/>
 <text x="508" y="166" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">94</text>
-<rect x="603" y="138" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:4.00s" x="603" y="138" width="166" height="42" rx="5" fill="#106955"/>
 <text x="686" y="166" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">94</text>
-<rect x="781" y="138" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:6.00s" x="781" y="138" width="166" height="42" rx="5" fill="#106955"/>
 <text x="864" y="166" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">94</text>
 <text x="36" y="216" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Arguments</text>
-<rect x="247" y="188" width="166" height="42" rx="5" fill="#283849"/>
+<rect class="cell" style="--delay:0.00s" x="247" y="188" width="166" height="42" rx="5" fill="#283849"/>
 <text x="330" y="216" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">4</text>
-<rect x="425" y="188" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:2.00s" x="425" y="188" width="166" height="42" rx="5" fill="#106955"/>
 <text x="508" y="216" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
-<rect x="603" y="188" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:4.00s" x="603" y="188" width="166" height="42" rx="5" fill="#106955"/>
 <text x="686" y="216" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
-<rect x="781" y="188" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:6.00s" x="781" y="188" width="166" height="42" rx="5" fill="#106955"/>
 <text x="864" y="216" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
 <text x="36" y="266" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Verification</text>
-<rect x="247" y="238" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:0.00s" x="247" y="238" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="330" y="266" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">72</text>
-<rect x="425" y="238" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:2.00s" x="425" y="238" width="166" height="42" rx="5" fill="#106955"/>
 <text x="508" y="266" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
-<rect x="603" y="238" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:4.00s" x="603" y="238" width="166" height="42" rx="5" fill="#106955"/>
 <text x="686" y="266" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
-<rect x="781" y="238" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:6.00s" x="781" y="238" width="166" height="42" rx="5" fill="#106955"/>
 <text x="864" y="266" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">96</text>
 <text x="36" y="316" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Workflow</text>
-<rect x="247" y="288" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:0.00s" x="247" y="288" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="330" y="316" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">85</text>
-<rect x="425" y="288" width="166" height="42" rx="5" fill="#226b75"/>
+<rect class="cell" style="--delay:2.00s" x="425" y="288" width="166" height="42" rx="5" fill="#226b75"/>
 <text x="508" y="316" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">56</text>
-<rect x="603" y="288" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:4.00s" x="603" y="288" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="686" y="316" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">79</text>
-<rect x="781" y="288" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:6.00s" x="781" y="288" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="864" y="316" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">88</text>
 <text x="36" y="366" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Decision</text>
-<rect x="247" y="338" width="166" height="42" rx="5" fill="#283849"/>
+<rect class="cell" style="--delay:0.00s" x="247" y="338" width="166" height="42" rx="5" fill="#283849"/>
 <text x="330" y="366" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">21</text>
-<rect x="425" y="338" width="166" height="42" rx="5" fill="#106955"/>
+<rect class="cell" style="--delay:2.00s" x="425" y="338" width="166" height="42" rx="5" fill="#106955"/>
 <text x="508" y="366" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">91</text>
-<rect x="603" y="338" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:4.00s" x="603" y="338" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="686" y="366" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">85</text>
-<rect x="781" y="338" width="166" height="42" rx="5" fill="#16796d"/>
+<rect class="cell" style="--delay:6.00s" x="781" y="338" width="166" height="42" rx="5" fill="#16796d"/>
 <text x="864" y="366" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">84</text>
 </g></svg>

@@ -7,7 +7,7 @@ from agentforge import calibration, secondary_metric
 from agentforge.evaluation_protocol import bind, digest, verify_binding
 from agentforge.final_runner import CASES_KEY, ENGINES, SOURCE_FILES
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 FROZEN = ROOT / 'configs/m5_baseline_frozen.json'
 REVISION = '1da06bec6a819da10b54c67e5c90972b46d81871'
 

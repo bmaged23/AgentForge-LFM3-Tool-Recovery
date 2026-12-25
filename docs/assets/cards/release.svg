@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="122" viewBox="0 0 320 122" role="img" aria-label="Release v1.0">
+<rect x="1" y="1" width="318" height="120" rx="14" fill="#102238" stroke="#36526d"/>
+<g fill="none" stroke="#9bc9ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<g ><path d="M19 26l14-8 14 8v15l-14 8-14-8zM19 26l14 8 14-8M33 34v15M26 22l14 8"/></g>
+<path d="M272 42l18-18m-15 0h15v15"/></g>
+<g font-family="DejaVu Sans,sans-serif"><text x="60" y="41" font-weight="bold" font-size="21" fill="#9bc9ff">Release v1.0</text>
+<text x="20" y="91" font-size="19" fill="#edf6ff">Files &amp; checksums</text></g></svg>

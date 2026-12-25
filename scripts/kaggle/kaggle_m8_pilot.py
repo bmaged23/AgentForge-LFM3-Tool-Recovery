@@ -166,7 +166,7 @@ def supervise():
     procs = {}
     for gpu, name in enumerate(['policy','reference']):
         env = dict(os.environ,AF_ROLE=name,AF_ID=run_id,CUDA_VISIBLE_DEVICES=str(gpu),
-                   PYTHONPATH=f'{code}/src:{code}/scripts',TOKENIZERS_PARALLELISM='false',
+                   PYTHONPATH=f'{code}/src:{code}/scripts/training:{code}/scripts/data:{code}/scripts/evaluation:{code}/scripts',TOKENIZERS_PARALLELISM='false',
                    HF_HUB_DISABLE_PROGRESS_BARS='1')
         procs[name] = subprocess.Popen([sys.executable,'-u',str(Path(__file__).resolve())],env=env)
         log('worker started', gpu=gpu, name=name)

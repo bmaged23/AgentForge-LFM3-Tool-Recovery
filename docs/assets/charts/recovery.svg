@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title">
+<title id="title">Tool recovery. Strict passes out of 480 matched trials.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .bar {transform-box:fill-box;transform-origin:left center;animation:draw 8s ease-in-out infinite;animation-delay:var(--delay)}
+ .reverse {transform-origin:right center}
+ .cell {animation:focus 8s ease-in-out infinite;animation-delay:var(--delay)}
+}
+@keyframes draw {
+ 0% {transform:scaleX(.04);opacity:.45}
+ 14%,92% {transform:scaleX(1);opacity:1}
+ 100% {transform:scaleX(.04);opacity:.45}
+}
+@keyframes focus {
+ 0%,24%,100% {stroke:transparent;stroke-width:0}
+ 5%,19% {stroke:#8dffe1;stroke-width:2.5}
+}
+</style>
+<rect x="0" y="0" width="1000" height="320" rx="18" fill="#101d2c"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="45" text-anchor="start" font-size="26" fill="#f4f8fc" font-weight="700">Tool recovery</text>
+<text x="36" y="78" text-anchor="start" font-size="18" fill="#b2c5da" font-weight="400">Strict passes out of 480 matched trials.</text>
+<text x="36" y="131" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Base</text>
+<rect x="170" y="110" width="680" height="26" rx="5" fill="#293f55"/>
+<rect class="bar" style="--delay:0.00s" x="170" y="110" width="272.0" height="26" rx="5" fill="#b2c5da"/>
+<text x="950" y="131" text-anchor="end" font-size="20" fill="#b2c5da" font-weight="700">192</text>
+<text x="36" y="179" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">SFT v3</text>
+<rect x="170" y="158" width="680" height="26" rx="5" fill="#293f55"/>
+<rect class="bar" style="--delay:0.18s" x="170" y="158" width="613.42" height="26" rx="5" fill="#9fcfff"/>
+<text x="950" y="179" text-anchor="end" font-size="20" fill="#9fcfff" font-weight="700">433</text>
+<text x="36" y="227" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">+ DPO</text>
+<rect x="170" y="206" width="680" height="26" rx="5" fill="#293f55"/>
+<rect class="bar" style="--delay:0.36s" x="170" y="206" width="637.5" height="26" rx="5" fill="#9fcfff"/>
+<text x="950" y="227" text-anchor="end" font-size="20" fill="#9fcfff" font-weight="700">450</text>
+<text x="36" y="275" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">+ GRPO</text>
+<rect x="170" y="254" width="680" height="26" rx="5" fill="#293f55"/>
+<rect class="bar" style="--delay:0.54s" x="170" y="254" width="648.83" height="26" rx="5" fill="#5be0bb"/>
+<text x="950" y="275" text-anchor="end" font-size="20" fill="#5be0bb" font-weight="700">458</text>
+</g></svg>

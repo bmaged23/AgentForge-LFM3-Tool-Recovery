@@ -26,7 +26,7 @@ A reservation request times out. Did the server accept it? Retrying immediately 
 
 [Quickstart](#quickstart) · [Evaluation](#evaluation) · [Training report](training-report.md) · [Release manifest](../releases/v1.0/release.json) · [License](../releases/v1.0/LICENSE)
 
-![Strict recovery passes out of 480 for the base model, SFT, DPO and GRPO](assets/recovery.svg)
+![Strict recovery passes out of 480 for the base model, SFT, DPO and GRPO](assets/charts/recovery.svg)
 
 ## Quickstart
 

@@ -1,5 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="358" viewBox="0 0 1000 358" role="img" aria-labelledby="title">
 <title id="title">Function calling versus the base model. Change in passes per 100 cases. Counts on the right show base → release.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .bar {transform-box:fill-box;transform-origin:left center;animation:draw 8s ease-in-out infinite;animation-delay:var(--delay)}
+ .reverse {transform-origin:right center}
+ .cell {animation:focus 8s ease-in-out infinite;animation-delay:var(--delay)}
+}
+@keyframes draw {
+ 0% {transform:scaleX(.04);opacity:.45}
+ 14%,92% {transform:scaleX(1);opacity:1}
+ 100% {transform:scaleX(.04);opacity:.45}
+}
+@keyframes focus {
+ 0%,24%,100% {stroke:transparent;stroke-width:0}
+ 5%,19% {stroke:#8dffe1;stroke-width:2.5}
+}
+</style>
 <rect x="0" y="0" width="1000" height="358" rx="18" fill="#101d2c"/>
 <g font-family="DejaVu Sans, sans-serif">
 <text x="36" y="45" text-anchor="start" font-size="26" fill="#f4f8fc" font-weight="700">Function calling versus the base model</text>
@@ -7,23 +23,23 @@
 <rect x="552" y="110" width="2" height="222" rx="0" fill="#68809c"/>
 <text x="552" y="109" text-anchor="middle" font-size="16" fill="#b2c5da" font-weight="400">0</text>
 <text x="36" y="139" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Simple Python</text>
-<rect x="493" y="120" width="60" height="23" rx="5" fill="#ffd277"/>
+<rect class="bar reverse" style="--delay:0.00s" x="493" y="120" width="60" height="23" rx="5" fill="#ffd277"/>
 <text x="483" y="139" text-anchor="end" font-size="19" fill="#ffd277" font-weight="700">-3</text>
 <text x="962" y="139" text-anchor="end" font-size="19" fill="#b2c5da" font-weight="400">92 → 89</text>
 <text x="36" y="182" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Multiple</text>
-<rect x="553" y="163" width="0" height="23" rx="5" fill="#b2c5da"/>
+<rect class="bar" style="--delay:0.18s" x="553" y="163" width="0" height="23" rx="5" fill="#b2c5da"/>
 <text x="563" y="182" text-anchor="start" font-size="19" fill="#b2c5da" font-weight="700">0</text>
 <text x="962" y="182" text-anchor="end" font-size="19" fill="#b2c5da" font-weight="400">91 → 91</text>
 <text x="36" y="225" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Parallel</text>
-<rect x="393" y="206" width="160" height="23" rx="5" fill="#ffd277"/>
+<rect class="bar reverse" style="--delay:0.36s" x="393" y="206" width="160" height="23" rx="5" fill="#ffd277"/>
 <text x="383" y="225" text-anchor="end" font-size="19" fill="#ffd277" font-weight="700">-8</text>
 <text x="962" y="225" text-anchor="end" font-size="19" fill="#b2c5da" font-weight="400">85 → 77</text>
 <text x="36" y="268" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Parallel multiple</text>
-<rect x="473" y="249" width="80" height="23" rx="5" fill="#ffd277"/>
+<rect class="bar reverse" style="--delay:0.54s" x="473" y="249" width="80" height="23" rx="5" fill="#ffd277"/>
 <text x="463" y="268" text-anchor="end" font-size="19" fill="#ffd277" font-weight="700">-4</text>
 <text x="962" y="268" text-anchor="end" font-size="19" fill="#b2c5da" font-weight="400">88 → 84</text>
 <text x="36" y="311" text-anchor="start" font-size="19" fill="#f4f8fc" font-weight="400">Irrelevance</text>
-<rect x="553" y="292" width="240" height="23" rx="5" fill="#5be0bb"/>
+<rect class="bar" style="--delay:0.72s" x="553" y="292" width="240" height="23" rx="5" fill="#5be0bb"/>
 <text x="803" y="311" text-anchor="start" font-size="19" fill="#5be0bb" font-weight="700">+12</text>
 <text x="962" y="311" text-anchor="end" font-size="19" fill="#b2c5da" font-weight="400">79 → 91</text>
 </g></svg>

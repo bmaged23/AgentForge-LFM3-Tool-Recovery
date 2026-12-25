@@ -8,7 +8,7 @@ import subprocess
 import sys
 import tomllib
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 EXCLUDE = {
     "m6-distill-1:443accc7c8cc10001eab",
     "m6-distill-1:911dee7a51332595206e",

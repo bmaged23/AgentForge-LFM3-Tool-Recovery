@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-labelledby="name">
+<title id="name">AgentForge training and release, from the pinned base model to two merged FP32 shards</title>
+<style>
+text{font-family:DejaVu Sans,sans-serif;fill:#edf6ff}
+.title{font-size:23px;font-weight:bold}
+.note{font-size:17px;fill:#bed1e7}
+.tag{font-size:16px;fill:#61e5c4;font-weight:bold;letter-spacing:1px}
+.panel{fill:#162d45;stroke:#395572;stroke-width:2}
+.route{stroke:#486886;stroke-width:4;fill:none}
+@media (prefers-reduced-motion:no-preference){
+ .panel{animation:lit 14s ease-in-out infinite;animation-delay:var(--t)}
+ .flow{stroke-dasharray:8 10;animation:travel 1s linear infinite}
+ .step{animation:rise 14s ease-in-out infinite;animation-delay:var(--t)}
+}
+@keyframes lit{0%,16%,100%{stroke:#395572;fill:#162d45}3%,13%{stroke:#61e5c4;fill:#15434e}}
+@keyframes travel{to{stroke-dashoffset:-36}}
+@keyframes rise{0%,16%,100%{transform:translateY(0)}5%,12%{transform:translateY(-5px)}}
+</style>
+<rect width="1000" height="460" rx="18" fill="#0c1a2b"/>
+<text x="32" y="45" class="title">From base model to release</text>
+<text x="966" y="44" class="note" text-anchor="end">LiquidAI / LFM3-1.7B</text>
+<path class="route" d="M121 167H978V270H762V294M762 361H136"/>
+<path class="route flow" style="stroke:#5be0bb" d="M121 167H978V270H762V294M762 361H136"/>
+<g class="step" style="--t:0s" transform="translate(0 0)">
+<rect class="panel" x="30" y="78" width="210" height="167" rx="13"/>
+<text x="48" y="110" class="tag">01 / CURATE</text>
+<text x="48" y="151" class="title">7,019 rows</text>
+<text x="48" y="187" class="note">Recovery + tools</text><text x="48" y="215" class="note">825 dev rows</text>
+</g>
+<g class="step" style="--t:2s">
+<rect class="panel" x="273" y="78" width="210" height="167" rx="13"/>
+<text x="291" y="110" class="tag">02 / SFT</text>
+<text x="291" y="151" class="title">Step 600</text>
+<text x="291" y="187" class="note">LoRA · rank 16</text><text x="291" y="215" class="note">433 / 480 passed</text>
+</g>
+<g class="step" style="--t:4s">
+<rect class="panel" x="516" y="78" width="210" height="167" rx="13"/>
+<text x="534" y="110" class="tag">03 / DPO</text>
+<text x="534" y="151" class="title">210 pairs</text>
+<text x="534" y="187" class="note">28 updates</text><text x="534" y="215" class="note">450 / 480 passed</text>
+</g>
+<g class="step" style="--t:6s">
+<rect class="panel" x="759" y="78" width="202" height="167" rx="13"/>
+<text x="777" y="110" class="tag">04 / GRPO</text>
+<text x="777" y="151" class="title">140 rollouts</text>
+<text x="777" y="187" class="note">8 updates</text><text x="777" y="215" class="note">458 / 480 passed</text>
+</g>
+<g class="step" style="--t:8s">
+<rect class="panel" x="676" y="294" width="285" height="135" rx="13"/>
+<text x="695" y="327" class="tag">05 / EVALUATE</text>
+<text x="695" y="366" class="title">980 matched cases</text>
+<text x="695" y="400" class="note">+ 132 transfer trials</text>
+</g>
+<g class="step" style="--t:10s">
+<rect class="panel" x="353" y="294" width="285" height="135" rx="13"/>
+<text x="372" y="327" class="tag">06 / VERIFY</text>
+<text x="372" y="366" class="title">Replay + merge</text>
+<text x="372" y="400" class="note">Reload · 3 logit probes</text>
+</g>
+<g class="step" style="--t:12s">
+<rect class="panel" x="30" y="294" width="285" height="135" rx="13"/>
+<text x="49" y="327" class="tag" style="fill:#ffd277">07 / RELEASE</text>
+<text x="49" y="366" class="title">Hugging Face</text>
+<text x="49" y="400" class="note">v1.0 · 2 FP32 shards</text>
+</g>
+<path fill="none" stroke="#bafbed" stroke-width="3" d="M251 160l7 7-7 7m243-14 7 7-7 7m243-14 7 7-7 7m18 107 7 7 7-7M662 354l-7 7 7 7m-323-14-7 7 7 7"/>
+</svg>

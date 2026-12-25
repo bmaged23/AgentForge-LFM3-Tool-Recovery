@@ -7,7 +7,7 @@ import subprocess
 from agentforge import calibration
 from agentforge.evaluation_protocol import bind, case_seed, digest, verify_binding
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 FROZEN = ROOT / 'configs/m5_bfcl_frozen.json'
 UPSTREAM = ROOT / '.cache/gorilla-pinned'
 BFCL_REVISION = '6ea57973c7a6097fd7c5915698c54c17c5b1b6c8'

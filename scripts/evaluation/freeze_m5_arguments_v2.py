@@ -16,7 +16,7 @@ from agentforge.holdout_isolation import audit_exact
 
 import freeze_m5_baseline as first
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 FOLDER = ROOT / 'data/final-selection-arguments-v2'
 FROZEN = ROOT / 'configs/m5_arguments_v2_frozen.json'
 MODULE = 'src/agentforge/holdout_arguments_v2.py'

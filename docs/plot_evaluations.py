@@ -21,17 +21,41 @@ def box(x, y, width, height, color, radius=5):
             f'rx="{radius}" fill="{color}"/>')
 
 
+MOTION = """<style>
+@media (prefers-reduced-motion:no-preference) {
+ .bar {transform-box:fill-box;transform-origin:left center;animation:draw 8s ease-in-out infinite;animation-delay:var(--delay)}
+ .reverse {transform-origin:right center}
+ .cell {animation:focus 8s ease-in-out infinite;animation-delay:var(--delay)}
+}
+@keyframes draw {
+ 0% {transform:scaleX(.04);opacity:.45}
+ 14%,92% {transform:scaleX(1);opacity:1}
+ 100% {transform:scaleX(.04);opacity:.45}
+}
+@keyframes focus {
+ 0%,24%,100% {stroke:transparent;stroke-width:0}
+ 5%,19% {stroke:#8dffe1;stroke-width:2.5}
+}
+</style>"""
+
+
+def animate(rect, index, kind="bar"):
+    delay = (2 if kind == "cell" else 0.18) * index
+    return rect.replace("<rect ", f'<rect class="{kind}" style="--delay:{delay:.2f}s" ')
+
+
 def save(name, title, caption, height, shapes):
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" '
         f'viewBox="0 0 1000 {height}" role="img" aria-labelledby="title">',
         f'<title id="title">{title}. {caption}</title>',
+        MOTION,
         box(0, 0, 1000, height, "#101d2c", 18),
         '<g font-family="DejaVu Sans, sans-serif">',
         text(36, 45, title, 26, bold=True), text(36, 78, caption, 18, DIM),
         *shapes, "</g></svg>",
     ]
-    (DOCS / "assets" / f"{name}.svg").write_text("\n".join(parts) + "\n")
+    (DOCS / "assets" / "charts" / f"{name}.svg").write_text("\n".join(parts) + "\n")
 
 
 def recovery():
@@ -54,10 +78,21 @@ def recovery():
             totals[i] += v
             color = ["#283849", "#305370", "#226b75", "#16796d", "#106955"][sum(
                 v >= t for t in (24, 48, 72, 90))]
-            shapes.extend([box(247+i*178, y, 166, 42, color),
+            shapes.extend([animate(box(247+i*178, y, 166, 42, color), i, "cell"),
                            text(330+i*178, y+28, v, 21, "#fff", "middle", True)])
     assert totals == [192, 433, 450, 458]
     save("pools", "Recovery by task", "Strict passes out of 96 per row. Greener cells indicate more passes.", 411, shapes)
+
+
+def overall():
+    shapes = []
+    for i, (name, value, color) in enumerate(zip(
+            ["Base", "SFT v3", "+ DPO", "+ GRPO"], [192, 433, 450, 458], [DIM, BLUE, BLUE, MINT])):
+        y = 110 + 48*i
+        shapes.extend([text(36, y+21, name), box(170, y, 680, 26, "#293f55"),
+                       animate(box(170, y, round(value*680/480, 2), 26, color), i),
+                       text(950, y+21, value, 20, color, "end", True)])
+    save("recovery", "Tool recovery", "Strict passes out of 480 matched trials.", 320, shapes)
 
 
 def transfer():
@@ -73,7 +108,7 @@ def transfer():
                 ["SFT v3", "+ DPO", "+ GRPO"], group["passed"], [DIM, BLUE, MINT])):
             y = 156 + j*48
             shapes.extend([text(x, y+20, stage, 18), box(x+98, y, 264, 24, "#293f55"),
-                           box(x+98, y, v*5.5, 24, color), text(x+378, y+20, f"{v}/48", 18, color)])
+                           animate(box(x+98, y, v*5.5, 24, color), j), text(x+378, y+20, f"{v}/48", 18, color)])
         shapes.append(text(x, 334, f"+{group['fixed']} passes over DPO", 19, MINT, bold=True))
     save("timeouts", "Transfer under timeouts", "When did the timeout occur? Each group contains 48 trials.", 365, shapes)
 
@@ -91,7 +126,8 @@ def bfcl():
         delta = final[j] - base[j]
         y = 120 + 43*j
         color = MINT if delta > 0 else GOLD if delta else DIM
-        shapes.extend([text(36, y+19, label), box(553 + min(delta, 0)*20, y, abs(delta)*20, 23, color),
+        shapes.extend([text(36, y+19, label), animate(box(553 + min(delta, 0)*20, y, abs(delta)*20, 23, color), j,
+                               "bar reverse" if delta < 0 else "bar"),
                        text(553 + delta*20 + (10 if delta >= 0 else -10), y+19, f"{delta:+}" if delta else "0", 19,
                             color, "start" if delta >= 0 else "end", True),
                        text(962, y+19, f"{base[j]} → {final[j]}", 19, DIM, "end")])
@@ -101,5 +137,6 @@ def bfcl():
 
 if __name__ == "__main__":
     recovery()
+    overall()
     transfer()
     bfcl()
