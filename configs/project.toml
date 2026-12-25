@@ -1,0 +1,13 @@
+[model]
+id = "LiquidAI/LFM3-1.7B"
+# Repository revision resolved 2026-11-21; GPU compatibility remains unverified.
+revision = "1da06bec6a819da10b54c67e5c90972b46d81871"
+
+[compute]
+platform = "kaggle"
+gpu_type = "NVIDIA T4"
+max_gpus = 2
+precision = "fp16"
+
+[reproducibility]
+seed = 42

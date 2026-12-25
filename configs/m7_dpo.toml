@@ -1,0 +1,7 @@
+# Small pilot. The adapter is copied from SFT v3 step 600.
+beta = 0.1
+lr = 0.000005
+epochs = 1
+accumulation = 8
+seed = 42
+max_length = 640

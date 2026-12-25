@@ -1,0 +1,57 @@
+{
+  "commit_denied": {
+    "n": 12,
+    "passed": [
+      11,
+      11,
+      11
+    ],
+    "fixed": 0,
+    "lost": 0,
+    "duplicate": 0
+  },
+  "permission_denied": {
+    "n": 12,
+    "passed": [
+      12,
+      12,
+      12
+    ],
+    "fixed": 0,
+    "lost": 0,
+    "duplicate": 0
+  },
+  "rate_limit": {
+    "n": 12,
+    "passed": [
+      12,
+      12,
+      12
+    ],
+    "fixed": 0,
+    "lost": 0,
+    "duplicate": 0
+  },
+  "timeout_after": {
+    "n": 48,
+    "passed": [
+      14,
+      18,
+      22
+    ],
+    "fixed": 4,
+    "lost": 0,
+    "duplicate": 0
+  },
+  "timeout_before": {
+    "n": 48,
+    "passed": [
+      20,
+      25,
+      32
+    ],
+    "fixed": 7,
+    "lost": 0,
+    "duplicate": 0
+  }
+}

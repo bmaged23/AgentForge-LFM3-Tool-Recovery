@@ -1,0 +1,12 @@
+AgentForge-LFM3-1.7B-Tool-Recovery-v1.0
+Independent derivative of LiquidAI/LFM3-1.7B by Liquid AI.
+Base revision 1da06bec6a819da10b54c67e5c90972b46d81871
+https://huggingface.co/LiquidAI/LFM3-1.7B
+
+Modification notice
+The AgentForge project post-trained the base model with SFT, DPO and GRPO.
+The two Safetensors shards contain merged FP32 weights. The weight index is
+regenerated. The configuration applies partial rotary embeddings through
+the proportional RoPE setting for full-attention layers. Generation settings,
+tokenizer files and the chat template were re-exported with Transformers.
+The original LFM Open License v1.0 is included in LICENSE.

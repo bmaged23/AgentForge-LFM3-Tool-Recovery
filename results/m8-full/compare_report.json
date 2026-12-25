@@ -1,0 +1,44 @@
+{
+  "status": "completed",
+  "exits": [
+    0,
+    0
+  ],
+  "parent_step": 600,
+  "method": "DPO+GRPO",
+  "adapter": "3001d9db3925677126a6b1f765326c2d23dcafa87d0cba008620f467effdc096",
+  "recovery": 458,
+  "bfcl": 432,
+  "by_category": {
+    "simple_python": {
+      "correct": 89,
+      "total": 100
+    },
+    "multiple": {
+      "correct": 91,
+      "total": 100
+    },
+    "parallel": {
+      "correct": 77,
+      "total": 100
+    },
+    "parallel_multiple": {
+      "correct": 84,
+      "total": 100
+    },
+    "irrelevance": {
+      "correct": 91,
+      "total": 100
+    }
+  },
+  "reference": {
+    "original": [
+      192,
+      435
+    ],
+    "v2": [
+      443,
+      423
+    ]
+  }
+}

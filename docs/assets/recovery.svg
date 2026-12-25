@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">AgentForge recovery benchmark</title>
+<desc id="desc">Out of 480 trials, the original model passed 192, supervised tuning passed 433, DPO passed 450 and GRPO passed 458.</desc>
+<rect width="1000" height="330" rx="20" fill="#101d2c"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f3f8fa">
+<text x="40" y="51" font-size="26" font-weight="bold">Tool recovery</text>
+<text x="957" y="50" text-anchor="end" fill="#a5c2d2" font-size="17">Strict passes  /  480 trials</text>
+<g stroke="#324356" stroke-width="1"><path d="M197 79V290 M359 79V290 M521 79V290 M683 79V290 M845 79V290"/></g>
+<g font-size="18"><text x="40" y="114">Base</text><text x="40" y="167">SFT v3</text><text x="40" y="220">+ DPO</text><text x="40" y="273" font-weight="bold">+ GRPO</text></g>
+<g fill="#7399bd"><rect x="197" y="94" width="259.2" height="24" rx="5" fill="#8397ac"/><rect x="197" y="147" width="584.55" height="24" rx="5"/><rect x="197" y="200" width="607.5" height="24" rx="5" fill="#8bbfe7"/><rect x="197" y="253" width="618.3" height="24" rx="5" fill="#5be0bb"/></g>
+<g text-anchor="end" font-size="20" font-weight="bold"><text x="956" y="114">192</text><text x="956" y="167">433</text><text x="956" y="220">450</text><text x="956" y="273" fill="#5be0bb">458</text></g>
+</g></svg>

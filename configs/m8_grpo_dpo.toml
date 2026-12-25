@@ -1,0 +1,8 @@
+# M7 DPO initialization, up to 72 synthetic groups and eight updates.
+seed = 42
+max_steps = 8
+max_groups = 72
+flat_warmup_groups = 0
+temperature = 1.25
+lr = 0.000002
+clip_epsilon = 0.2

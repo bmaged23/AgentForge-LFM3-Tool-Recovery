@@ -1,0 +1,28 @@
+# SFT v3: the earlier settings on the larger mixture. One pass: SFT v2's checkpoint at two thirds
+# of a pass already matched its final one. save_every and eval_every are set by the notebook
+# builder to a sixth of the planned steps.
+[model]
+id = "LiquidAI/LFM3-1.7B"
+revision = "1da06bec6a819da10b54c67e5c90972b46d81871"
+
+[data]
+max_length = 1536
+
+[lora]
+r = 16
+alpha = 32
+dropout = 0.0
+target_modules = ["q_proj", "k_proj", "v_proj", "o_proj", "w1", "w2", "w3", "in_proj", "out_proj"]
+
+[train]
+seed = 42
+epochs = 1
+learning_rate = 1e-4
+weight_decay = 0.01
+warmup_steps = 30
+accumulation = 8
+grad_clip = 1.0
+save_every = 150
+eval_every = 150
+eval_records = 100
+keep_checkpoints = 6

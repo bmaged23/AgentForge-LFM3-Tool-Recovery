@@ -1,0 +1,10 @@
+{
+  "ambiguous | pass | pass | pass": 12,
+  "lookup | pass | pass | pass": 24,
+  "missing_record | pass | pass | pass": 24,
+  "provided | pass | pass | pass": 24,
+  "ambiguous | 0 calls then clarify | 0 calls then clarify | 0 calls then clarify": 1,
+  "ambiguous | pass | unjustified_call | unjustified_call": 6,
+  "ambiguous | pass | pass | unjustified_call": 1,
+  "ambiguous | unjustified_call | unjustified_call | unjustified_call": 4
+}

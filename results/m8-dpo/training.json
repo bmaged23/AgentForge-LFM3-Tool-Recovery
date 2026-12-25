@@ -1,0 +1,16 @@
+{
+  "stop_reason": "max_steps",
+  "optimizer_steps": 8,
+  "groups": 35,
+  "flat_groups": 27,
+  "nonfinite_groups": 0,
+  "rollouts": 140,
+  "valid_rollouts": 140,
+  "reward_mean": 0.7714285714285715,
+  "reward_variance_mean": 0.04285714285714286,
+  "completion_tokens": 21854,
+  "optimization_tokens": 5545,
+  "elapsed_seconds": 1623.005,
+  "completion_tokens_per_second": 13.465,
+  "score_mismatch_groups": 0
+}

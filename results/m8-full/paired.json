@@ -1,0 +1,44 @@
+{
+  "arguments": {
+    "total": 96,
+    "dpo": 96,
+    "grpo": 96,
+    "fixed": 0,
+    "broken": 0
+  },
+  "bfcl": {
+    "total": 500,
+    "dpo": 432,
+    "grpo": 432,
+    "fixed": 0,
+    "broken": 0
+  },
+  "decision": {
+    "total": 96,
+    "dpo": 85,
+    "grpo": 84,
+    "fixed": 0,
+    "broken": 1
+  },
+  "stateful": {
+    "total": 96,
+    "dpo": 94,
+    "grpo": 94,
+    "fixed": 0,
+    "broken": 0
+  },
+  "verification": {
+    "total": 96,
+    "dpo": 96,
+    "grpo": 96,
+    "fixed": 0,
+    "broken": 0
+  },
+  "workflow": {
+    "total": 96,
+    "dpo": 79,
+    "grpo": 88,
+    "fixed": 9,
+    "broken": 0
+  }
+}

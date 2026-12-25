@@ -1,0 +1,7 @@
+# Bounded online pilot, SFT v3 step 600 only
+seed = 42
+max_steps = 8
+max_groups = 24
+temperature = 1.25
+lr = 0.000002
+clip_epsilon = 0.2

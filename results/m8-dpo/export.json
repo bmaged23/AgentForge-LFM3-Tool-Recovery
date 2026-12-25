@@ -1,0 +1,8 @@
+{
+  "files": {
+    "adapter_model.safetensors": "3001d9db3925677126a6b1f765326c2d23dcafa87d0cba008620f467effdc096",
+    "adapter_config.json": "cb4142e1d233adbffe92a96ab11c2c1a6a9d381a8bcc47dae66efece63a7283b",
+    "README.md": "db600c4fafe24eaa8ba7f60b69c66c92e39490855377ba46fbf8adcf722415d5"
+  },
+  "reload_max_error": 0.0
+}

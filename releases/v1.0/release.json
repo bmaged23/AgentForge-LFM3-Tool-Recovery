@@ -1,0 +1,44 @@
+{
+  "status": "verified",
+  "base": "LiquidAI/LFM3-1.7B",
+  "revision": "1da06bec6a819da10b54c67e5c90972b46d81871",
+  "adapter_hashes": {
+    "adapter_model.safetensors": "3001d9db3925677126a6b1f765326c2d23dcafa87d0cba008620f467effdc096",
+    "adapter_config.json": "cb4142e1d233adbffe92a96ab11c2c1a6a9d381a8bcc47dae66efece63a7283b"
+  },
+  "packages": [
+    "transformers==5.24.0",
+    "peft==0.21.2",
+    "accelerate==1.15.0"
+  ],
+  "dtype": "float32",
+  "merge_max_abs_errors": [
+    9.15229320526123e-05,
+    3.647804260253906e-05,
+    1.9073486328125e-05
+  ],
+  "reload_max_abs_errors": [
+    9.15229320526123e-05,
+    3.647804260253906e-05,
+    1.9073486328125e-05
+  ],
+  "tolerance": 0.005,
+  "files": {
+    "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "config.json": "1d2b67875774c06e6fbd303fd0f16b8fc230b9b21548f029d9cf3663d5412947",
+    "generation_config.json": "4a4c8e30e85b18d6459cb2244c9901c52e8c6f1b4622fa45cd97d669255eac83",
+    "model-00001-of-00002.safetensors": "f5f9a93a8895b8b6c7182f7549e35cec0205587907b8e0efb6409e84df68d931",
+    "model-00002-of-00002.safetensors": "44337d4264d2c2ae7a54c6771b7166e6e7e1ae42fb839b2871be36338e02043a",
+    "model.safetensors.index.json": "82235899aa381c6787f11a8111a9418a9c9ab8cc62edf506b31ce37391ea1564",
+    "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+    "tokenizer_config.json": "86f27a9379ad5932315ed8dd9c2b54ba83b942e4e9f6dcac19e5d75664d29637"
+  },
+  "model_id": "bola23/AgentForge-LFM3-1.7B-Tool-Recovery-v1.0",
+  "version": "1.0",
+  "lineage": [
+    "SFT v3 step 600",
+    "DPO 28 updates",
+    "GRPO 8 updates"
+  ],
+  "quantized": false
+}
