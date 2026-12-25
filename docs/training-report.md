@@ -17,6 +17,8 @@ The SFT mixture combined 3,220 recovery rows, 3,500 general rows and 299 curated
 
 ## Matched evaluation
 
+![Pass counts for each of the five recovery tasks by stage](assets/charts/pools.svg)
+
 | Recovery pool | Base | SFT v3 | DPO | GRPO |
 |---|---:|---:|---:|---:|
 | Stateful | 10 | 94 | 94 | 94 |
@@ -28,7 +30,15 @@ The SFT mixture combined 3,220 recovery rows, 3,500 general rows and 299 curated
 
 Each pool contains 96 trajectories. The revised argument set replaces the original argument set. The replay checked case identities, seeds and saved responses. GRPO fixed nine workflows relative to DPO and lost one decision. On five BFCL categories of 100 cases each, the official checker reproduced 432/500 (86.4%), 0.6 percentage points below the base model and within the two-point allowance.
 
+## Function calling
+
+![BFCL change in passes by category, base to final checkpoint](assets/charts/bfcl.svg)
+
+The largest gain was on irrelevant tools (+12). Parallel calls lost eight cases and parallel multiple calls lost four. [Base audit](../results/m8-full/bfcl-base.json) · [Final scores](../results/m8-full/compare_report.json)
+
 ## Transfer and failure analysis
+
+![Timeout outcomes before and after the reservation](assets/charts/timeouts.svg)
 
 On 132 matched workflow trials, SFT passed 69, DPO passed 78 and GRPO passed 89. Relative to DPO, GRPO fixed seven timeout-before cases and four timeout-after cases, lost none and made no duplicate commits. All three passed 35/36 denial and rate-limit controls. The final checkpoint still failed 42/96 timeout trials. The paired analysis compared saved records from both runs.
 

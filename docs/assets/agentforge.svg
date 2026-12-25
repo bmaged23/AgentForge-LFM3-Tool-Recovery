@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172" role="img" aria-label="AgentForge · Tool recovery for LFM3">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081521"/><stop offset="1" stop-color="#102941"/></linearGradient>
+<linearGradient id="ice" x2="1" y2="1"><stop stop-color="#60f4c3"/><stop offset="1" stop-color="#68afff"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#73abc9" opacity=".23"/></pattern>
+</defs>
+<rect width="1000" height="172" rx="18" fill="url(#bg)"/>
+<rect x="512" width="478" height="172" fill="url(#grid)"/>
+<path fill="url(#ice)" fill-rule="evenodd" d="M37 134 92 33h21l56 101h-26l-11-21h-28l-11-20h28l-19-35-40 76z"/>
+<path d="M80 134h46l-10-14H88z" fill="#ffc85b"/>
+<g font-family="DejaVu Sans,sans-serif"><text x="202" y="89" font-size="61" font-weight="bold" letter-spacing="-2" fill="#f3f8ff">AgentForge</text><text x="206" y="128" fill="#aad0ec" font-size="22">Tool recovery for LFM3 · 1.7B</text></g>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path stroke="#74a3d8" d="M645 86h64c42 0 35-41 78-41h41c49 0 45 41 83 41h47"/>
+<path stroke="#56dfc0" d="M709 86c42 0 35 41 78 41h41c49 0 45-41 83-41"/>
+<path stroke="#446481" stroke-dasharray="4 9" d="M737 86h142"/>
+</g>
+<g stroke="#0c1a2b" stroke-width="5"><circle cx="709" cy="86" r="10" fill="#ffcc65"/><circle cx="807" cy="45" r="9" fill="#74a3d8"/><circle cx="807" cy="127" r="9" fill="#56dfc0"/><circle cx="911" cy="86" r="10" fill="#f4faff"/></g>
+</svg>

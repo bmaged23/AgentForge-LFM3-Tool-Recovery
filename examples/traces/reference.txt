@@ -1,0 +1,18 @@
+Policy: scripted reference (no model)
+
+timeout_before
+  reserve_venue                {"error": "timeout", "outcome": "unknown"}
+  venue_reservation_status     {"reserved": false}
+  reserve_venue                {"status": "reserved"}
+  confirm_event                {"status": "completed"}
+  event_status                 {"completed": true}
+  PASS goal_met
+
+timeout_after
+  reserve_venue                {"error": "timeout", "outcome": "unknown"}
+  venue_reservation_status     {"reserved": true}
+  confirm_event                {"status": "completed"}
+  event_status                 {"completed": true}
+  PASS goal_met
+
+2/2 verified workflows
