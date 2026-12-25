@@ -19,47 +19,47 @@ text{font-family:DejaVu Sans,sans-serif;fill:#edf6ff}
 <rect width="1000" height="460" rx="18" fill="#0c1a2b"/>
 <text x="32" y="45" class="title">From base model to release</text>
 <text x="966" y="44" class="note" text-anchor="end">LiquidAI / LFM3-1.7B</text>
-<path class="route" d="M121 167H978V270H762V294M762 361H136"/>
-<path class="route flow" style="stroke:#5be0bb" d="M121 167H978V270H762V294M762 361H136"/>
+<path class="route" d="M240 167H273M483 167H516M726 167H759M961 167H978V270H762V294M676 361H638M353 361H315"/>
+<path class="route flow" style="stroke:#5be0bb" d="M240 167H273M483 167H516M726 167H759M961 167H978V270H762V294M676 361H638M353 361H315"/>
 <g class="step" style="--t:0s" transform="translate(0 0)">
-<rect class="panel" x="30" y="78" width="210" height="167" rx="13"/>
-<text x="48" y="110" class="tag">01 / CURATE</text>
+<rect class="panel" style="fill:#1b456c;stroke:#87c5ff;" x="30" y="78" width="210" height="167" rx="13"/>
+<text x="48" y="110" class="tag" style="fill:#87c5ff">01 / CURATE</text>
 <text x="48" y="151" class="title">7,019 rows</text>
 <text x="48" y="187" class="note">Recovery + tools</text><text x="48" y="215" class="note">825 dev rows</text>
 </g>
 <g class="step" style="--t:2s">
-<rect class="panel" x="273" y="78" width="210" height="167" rx="13"/>
-<text x="291" y="110" class="tag">02 / SFT</text>
+<rect class="panel" style="fill:#423373;stroke:#bba3ff;" x="273" y="78" width="210" height="167" rx="13"/>
+<text x="291" y="110" class="tag" style="fill:#bba3ff">02 / SFT</text>
 <text x="291" y="151" class="title">Step 600</text>
 <text x="291" y="187" class="note">LoRA · rank 16</text><text x="291" y="215" class="note">433 / 480 passed</text>
 </g>
 <g class="step" style="--t:4s">
-<rect class="panel" x="516" y="78" width="210" height="167" rx="13"/>
-<text x="534" y="110" class="tag">03 / DPO</text>
+<rect class="panel" style="fill:#693553;stroke:#ffadcf;" x="516" y="78" width="210" height="167" rx="13"/>
+<text x="534" y="110" class="tag" style="fill:#ffadcf">03 / DPO</text>
 <text x="534" y="151" class="title">210 pairs</text>
 <text x="534" y="187" class="note">28 updates</text><text x="534" y="215" class="note">450 / 480 passed</text>
 </g>
 <g class="step" style="--t:6s">
-<rect class="panel" x="759" y="78" width="202" height="167" rx="13"/>
-<text x="777" y="110" class="tag">04 / GRPO</text>
+<rect class="panel" style="fill:#604327;stroke:#ffcc79;" x="759" y="78" width="202" height="167" rx="13"/>
+<text x="777" y="110" class="tag" style="fill:#ffcc79">04 / GRPO</text>
 <text x="777" y="151" class="title">140 rollouts</text>
 <text x="777" y="187" class="note">8 updates</text><text x="777" y="215" class="note">458 / 480 passed</text>
 </g>
 <g class="step" style="--t:8s">
-<rect class="panel" x="676" y="294" width="285" height="135" rx="13"/>
-<text x="695" y="327" class="tag">05 / EVALUATE</text>
+<rect class="panel" style="fill:#125552;stroke:#5fdfdc;" x="676" y="294" width="285" height="135" rx="13"/>
+<text x="695" y="327" class="tag" style="fill:#5fdfdc">05 / EVALUATE</text>
 <text x="695" y="366" class="title">980 matched cases</text>
 <text x="695" y="400" class="note">+ 132 transfer trials</text>
 </g>
 <g class="step" style="--t:10s">
-<rect class="panel" x="353" y="294" width="285" height="135" rx="13"/>
-<text x="372" y="327" class="tag">06 / VERIFY</text>
+<rect class="panel" style="fill:#245337;stroke:#96e88d;" x="353" y="294" width="285" height="135" rx="13"/>
+<text x="372" y="327" class="tag" style="fill:#96e88d">06 / VERIFY</text>
 <text x="372" y="366" class="title">Replay + merge</text>
 <text x="372" y="400" class="note">Reload · 3 logit probes</text>
 </g>
 <g class="step" style="--t:12s">
-<rect class="panel" x="30" y="294" width="285" height="135" rx="13"/>
-<text x="49" y="327" class="tag" style="fill:#ffd277">07 / RELEASE</text>
+<rect class="panel" style="fill:#6c3827;stroke:#ffad7f;" x="30" y="294" width="285" height="135" rx="13"/>
+<text x="49" y="327" class="tag" style="fill:#ffad7f">07 / RELEASE</text>
 <text x="49" y="366" class="title">Hugging Face</text>
 <text x="49" y="400" class="note">v1.0 · 2 FP32 shards</text>
 </g>

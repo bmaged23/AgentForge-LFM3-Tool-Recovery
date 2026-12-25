@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="122" viewBox="0 0 320 122" role="img" aria-label="Hugging Face">
-<rect x="1" y="1" width="318" height="120" rx="14" fill="#102238" stroke="#36526d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="66" viewBox="0 0 320 66" role="img" aria-label="Hugging Face">
+<rect x="1" y="1" width="318" height="64" rx="14" fill="#102238" stroke="#36526d"/>
 <g fill="none" stroke="#ffd36b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
 <g stroke='none'><circle cx="33" cy="33" r="15" fill="#ffd36b"/><g fill="#172333"><circle cx="28" cy="30" r="2"/><circle cx="38" cy="30" r="2"/><path d="M27 35Q33 44 39 35Z"/></g><path d="M16 40l8 6m26-6-8 6" stroke="#ffd36b" stroke-width="5" stroke-linecap="round"/></g>
 <path d="M272 42l18-18m-15 0h15v15"/></g>
 <g font-family="DejaVu Sans,sans-serif"><text x="60" y="41" font-weight="bold" font-size="21" fill="#ffd36b">Hugging Face</text>
-<text x="20" y="91" font-size="19" fill="#edf6ff">Model card &amp; weights</text></g></svg>
+</g></svg>

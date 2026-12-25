@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="184" viewBox="0 0 1060 184" role="img" aria-label="AgentForge results at a glance">
+<rect x="1" y="1" width="1058" height="182" rx="15" fill="#fbfdff" stroke="#bbc9da"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#142a41">
+<text x="22" y="35" font-size="21" font-weight="bold">At a glance</text>
+<text x="1036" y="34" text-anchor="end" font-size="16" fill="#4a6078">AgentForge  /  v1.0</text>
+<g transform="translate(20 53)">
+<rect width="196" height="111" fill="#f1f5fa" stroke="#cedae7" rx="11"/>
+<text x="14" y="39" font-size="29" font-weight="bold" fill="#0a7390">95.42%</text>
+<text x="14" y="68" font-size="17" font-weight="bold">Recovery</text>
+<text x="14" y="92" font-size="15" fill="#475e76">458 / 480 trials</text></g>
+<g transform="translate(226 53)">
+<rect width="196" height="111" fill="#f1f5fa" stroke="#cedae7" rx="11"/>
+<text x="14" y="39" font-size="29" font-weight="bold" fill="#245bc2">67.42%</text>
+<text x="14" y="68" font-size="17" font-weight="bold">Tool transfer</text>
+<text x="14" y="92" font-size="15" fill="#475e76">89 / 132 trials</text></g>
+<g transform="translate(432 53)">
+<rect width="196" height="111" fill="#f1f5fa" stroke="#cedae7" rx="11"/>
+<text x="14" y="39" font-size="29" font-weight="bold" fill="#6945b1">86.40%</text>
+<text x="14" y="68" font-size="17" font-weight="bold">BFCL sample</text>
+<text x="14" y="92" font-size="15" fill="#475e76">432 / 500 cases</text></g>
+<g transform="translate(638 53)">
+<rect width="196" height="111" fill="#f1f5fa" stroke="#cedae7" rx="11"/>
+<text x="14" y="39" font-size="29" font-weight="bold" fill="#08765c">0</text>
+<text x="14" y="68" font-size="17" font-weight="bold">Duplicate commits</text>
+<text x="14" y="92" font-size="15" fill="#475e76">132 transfer trials</text></g>
+<g transform="translate(844 53)">
+<rect width="196" height="111" fill="#f1f5fa" stroke="#cedae7" rx="11"/>
+<text x="14" y="39" font-size="29" font-weight="bold" fill="#2559ac">51 / 51</text>
+<text x="14" y="68" font-size="17" font-weight="bold">Unit tests</text>
+<text x="14" y="92" font-size="15" fill="#475e76">Kaggle CPU</text></g>
+</g></svg>

@@ -1,4 +1,14 @@
-![AgentForge · Tool recovery for LFM3 1.7B](docs/assets/agentforge.svg)
+<h1 align="center">AgentForge</h1>
+
+<p align="center"><strong>Fine-tuning LFM3-1.7B to recover from failed tool calls and verify the outcome.</strong></p>
+
+<p align="center">
+  <a href="https://huggingface.co/LiquidAI/LFM3-1.7B"><img alt="Base model LFM3-1.7B" src="https://img.shields.io/badge/base-LFM3--1.7B-3478c8"></a>
+  <a href="#training-recipe"><img alt="Training SFT, DPO and GRPO" src="https://img.shields.io/badge/training-SFT%20%E2%86%92%20DPO%20%E2%86%92%20GRPO-7355be"></a>
+  <a href="releases/v1.0/README.md"><img alt="FP32 Safetensors" src="https://img.shields.io/badge/weights-FP32%20Safetensors-157966"></a>
+  <a href="tests"><img alt="51 tests passed on Kaggle CPU" src="https://img.shields.io/badge/tests-51%20passed-228446"></a>
+  <a href="releases/v1.0/LICENSE"><img alt="Model license LFM 1.0" src="https://img.shields.io/badge/model%20license-LFM%201.0-95541c"></a>
+</p>
 
 <p align="center">
   <a href="https://huggingface.co/bola23/AgentForge-LFM3-1.7B-Tool-Recovery-v1.0"><img width="32%" src="docs/assets/cards/huggingface.svg" alt="Hugging Face model card and weights"></a>
@@ -6,15 +16,19 @@
   <a href="https://github.com/bmaged23/AgentForge-LFM3-Tool-Recovery/releases/tag/v1.0"><img width="32%" src="docs/assets/cards/release.svg" alt="Release v1.0"></a>
 </p>
 
+**A reservation request times out. Should the agent retry?** The server may have already booked the room. The reference policy checks the reservation first, retries only if needed, then verifies that the event was confirmed.
+
+![After a timeout the reference checks reservation status. Retry once with the same key if absent. Otherwise skip the retry. Both paths confirm once and verify.](docs/assets/pipeline/timeout.gif)
+
+<p align="center"><sub>Scripted demonstration · Same request and timeout, two possible server states · <a href="examples/traces/reference.txt">Read both traces</a></sub></p>
+
+On 480 simulated recovery trials, fine-tuning raised the pass rate from **40.00% to 95.42%**. When the tools, domains and seeds changed, the model passed **89 of 132** workflows. All 11 improvements over DPO on that transfer test came from timeout cases.
+
+[![At a glance. Recovery 458 of 480, transfer 89 of 132, BFCL 432 of 500, zero duplicate commits on transfer, 51 tests passed.](docs/assets/summary.svg)](docs/training-report.md)
+
 <p align="center"><a href="#run-the-demo">Run the demo</a> · <a href="#results">Results</a> · <a href="#training-recipe">Training recipe</a> · <a href="docs/repository-guide.md">Code map</a></p>
 
-**A timed-out write may already have succeeded.** AgentForge teaches [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) to check state before retrying, correct tool arguments and verify that an action took effect.
-
-The release passed **458 of 480** simulated recovery trials, up from **192** for the base model. The harder test was transferring those behaviors to different tools, where it passed **89 of 132** trials.
-
 ## Run the demo
-
-![After a timeout the reference checks reservation status. Retry once with the same key if absent. Otherwise skip the retry. Both paths confirm once and verify.](docs/assets/pipeline/timeout.svg)
 
 The two runs use the **same request, tools and timeout response**. Only a status lookup reveals whether the room was reserved. Try the scripted reference with Python 3.11+ from the repository root. No GPU, account or model download is needed.
 
@@ -44,22 +58,24 @@ The [example](examples/recover.py) prints each observation and exits with a nonz
 
 ## Results
 
+![Recovery passes out of 480. Base 192, SFT 433, DPO 450, GRPO 458.](docs/assets/charts/recovery.gif)
+
 | Evaluation | Base | SFT v3 | + DPO | + GRPO |
 |---|---:|---:|---:|---:|
 | Recovery · 480 trials | 40.00% | 90.21% | 93.75% | **95.42%** |
 | Workflow transfer · 132 trials | — | 52.27% | 59.09% | **67.42%** |
 | BFCL sample · 500 trials | **87.00%** | 86.20% | 86.40% | 86.40% |
 
-**The aggregate recovery score hid a regression.** SFT improved overall recovery but dropped dependent workflows from 85 to 56 passes out of 96. DPO brought that back to 79 and GRPO to 88. On the separate transfer set, all 11 gains over DPO came from timeout cases.
+**The aggregate recovery score hid a regression.** SFT improved overall recovery but dropped dependent workflows from 85 to 56 passes out of 96. DPO brought that back to 79 and GRPO to 88.
 
-![Transfer under timeouts. Before the write, SFT, DPO and GRPO passed 20, 25 and 32 of 48. After the write they passed 14, 18 and 22.](docs/assets/charts/timeouts.svg)
+![Transfer under timeouts. Before the write, SFT, DPO and GRPO passed 20, 25 and 32 of 48. After the write they passed 14, 18 and 22.](docs/assets/charts/timeouts.gif)
 
 <details>
 <summary><strong>Recovery by task and BFCL category changes</strong></summary>
 
-![Strict recovery passes per 96 trials for five tasks across four checkpoints](docs/assets/charts/pools.svg)
+![Strict recovery passes per 96 trials for five tasks across four checkpoints](docs/assets/charts/pools.gif)
 
-![BFCL changes per 100 trials. Simple Python −3, multiple 0, parallel −8, parallel multiple −4 and irrelevance +12.](docs/assets/charts/bfcl.svg)
+![BFCL changes per 100 trials. Simple Python −3, multiple 0, parallel −8, parallel multiple −4 and irrelevance +12.](docs/assets/charts/bfcl.gif)
 
 [Recovery outcomes](results/m8-full/paired.json) · [Base BFCL](results/m8-full/bfcl-base.json) · [Release BFCL](results/m8-full/compare_report.json) · [Chart source](docs/plot_evaluations.py)
 
@@ -69,7 +85,7 @@ These are single-run results on reused simulation patterns and a five-category B
 
 ## Training recipe
 
-![Fine-tuning pipeline from the 7,019-row mixture through SFT step 600, DPO and GRPO to scoring, verification and FP32 export](docs/assets/pipeline/training.svg)
+![Fine-tuning pipeline from the 7,019-row mixture through SFT step 600, DPO and GRPO to scoring, verification and FP32 export](docs/assets/pipeline/training.gif)
 
 
 | Stage | Data | Selected checkpoint | Implementation |
