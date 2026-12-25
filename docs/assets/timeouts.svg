@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365" role="img" aria-labelledby="title">
+<title id="title">Transfer under timeouts. When did the timeout occur? Each group contains 48 trials.</title>
+<rect x="0" y="0" width="1000" height="365" rx="18" fill="#101d2c"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="45" text-anchor="start" font-size="26" fill="#f4f8fc" font-weight="700">Transfer under timeouts</text>
+<text x="36" y="78" text-anchor="start" font-size="18" fill="#b2c5da" font-weight="400">When did the timeout occur? Each group contains 48 trials.</text>
+<text x="36" y="129" text-anchor="start" font-size="21" fill="#f4f8fc" font-weight="700">Before reservation</text>
+<text x="36" y="176" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">SFT v3</text>
+<rect x="134" y="156" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="134" y="156" width="110.0" height="24" rx="5" fill="#b2c5da"/>
+<text x="414" y="176" text-anchor="start" font-size="18" fill="#b2c5da" font-weight="400">20/48</text>
+<text x="36" y="224" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">+ DPO</text>
+<rect x="134" y="204" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="134" y="204" width="137.5" height="24" rx="5" fill="#9fcfff"/>
+<text x="414" y="224" text-anchor="start" font-size="18" fill="#9fcfff" font-weight="400">25/48</text>
+<text x="36" y="272" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">+ GRPO</text>
+<rect x="134" y="252" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="134" y="252" width="176.0" height="24" rx="5" fill="#5be0bb"/>
+<text x="414" y="272" text-anchor="start" font-size="18" fill="#5be0bb" font-weight="400">32/48</text>
+<text x="36" y="334" text-anchor="start" font-size="19" fill="#5be0bb" font-weight="700">+7 passes over DPO</text>
+<text x="518" y="129" text-anchor="start" font-size="21" fill="#f4f8fc" font-weight="700">After reservation</text>
+<text x="518" y="176" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">SFT v3</text>
+<rect x="616" y="156" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="616" y="156" width="77.0" height="24" rx="5" fill="#b2c5da"/>
+<text x="896" y="176" text-anchor="start" font-size="18" fill="#b2c5da" font-weight="400">14/48</text>
+<text x="518" y="224" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">+ DPO</text>
+<rect x="616" y="204" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="616" y="204" width="99.0" height="24" rx="5" fill="#9fcfff"/>
+<text x="896" y="224" text-anchor="start" font-size="18" fill="#9fcfff" font-weight="400">18/48</text>
+<text x="518" y="272" text-anchor="start" font-size="18" fill="#f4f8fc" font-weight="400">+ GRPO</text>
+<rect x="616" y="252" width="264" height="24" rx="5" fill="#293f55"/>
+<rect x="616" y="252" width="121.0" height="24" rx="5" fill="#5be0bb"/>
+<text x="896" y="272" text-anchor="start" font-size="18" fill="#5be0bb" font-weight="400">22/48</text>
+<text x="518" y="334" text-anchor="start" font-size="19" fill="#5be0bb" font-weight="700">+4 passes over DPO</text>
+</g></svg>

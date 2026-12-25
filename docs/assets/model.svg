@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="name">
+<title id="name">AgentForge · LFM3 Tool Recovery · View the v1.0 model on Hugging Face</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#0b1727"/><stop offset="1" stop-color="#163452"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7098c1" opacity=".27"/></pattern>
+</defs>
+<rect width="1000" height="244" rx="18" fill="url(#bg)"/>
+<rect x="428" width="560" height="244" fill="url(#grid)"/>
+<g fill="none" stroke="#57dfc2" stroke-width="4" stroke-linejoin="round"><path d="M47 58 61 34H89L103 58 89 82H61Z"/><path d="m60 68 15-26 15 26M67 58h16"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="121" y="69" font-size="32" fill="#f3f7fc" font-weight="bold">AgentForge</text>
+<text x="42" y="149" font-size="48" font-weight="bold" fill="#fff">LFM3 Tool Recovery</text>
+<text x="46" y="199" font-size="20" fill="#a9c5de">1.7B parameters   ·   SFT → DPO → GRPO</text>
+<rect x="647" y="30" width="319" height="184" rx="14" fill="#0b1727" stroke="#417194"/>
+<text x="672" y="71" font-size="22" font-weight="bold" fill="#fff">Hugging Face</text>
+<text x="940" y="70" text-anchor="end" fill="#5edbc2" font-size="18">v1.0</text>
+<text x="672" y="109" font-size="18" fill="#b9cde2">FP32  ·  Safetensors</text>
+<rect x="671" y="134" width="270" height="55" rx="9" fill="#ffd367"/>
+<text x="691" y="169" font-size="19" font-weight="bold" fill="#112239">View model card</text>
+<path d="M904 170l16-16m-14 0h14v14" fill="none" stroke="#112239" stroke-width="3"/>
+</g></svg>

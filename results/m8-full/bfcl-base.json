@@ -1,0 +1,27 @@
+{
+  "status": "official_scoring_replayed",
+  "cases": 500,
+  "by_category": {
+    "simple_python": {
+      "correct": 92,
+      "total": 100
+    },
+    "multiple": {
+      "correct": 91,
+      "total": 100
+    },
+    "parallel": {
+      "correct": 85,
+      "total": 100
+    },
+    "parallel_multiple": {
+      "correct": 88,
+      "total": 100
+    },
+    "irrelevance": {
+      "correct": 79,
+      "total": 100
+    }
+  },
+  "correct": 435
+}
